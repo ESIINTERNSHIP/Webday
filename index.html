@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#fbf9f5">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://accounts.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https://*.googleusercontent.com; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://accounts.google.com; frame-src 'self' https://accounts.google.com; form-action 'self'; base-uri 'self'; object-src 'none'">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Webday — Get a Website, Grow Your Business">
+<meta property="og:description" content="Webday: any website you want, fixed price Rs 5,000. Only Rs 500 first, Rs 4,500 when it goes live. 63 live demos to try, create an account with Google.">
+<meta name="twitter:card" content="summary">
+<title>Webday — Get a Website, Grow Your Business</title>
+<meta name="description" content="Webday makes any website you want for a fixed price of Rs 5,000. Restaurant, shop, salon, clinic — 63 live demos, create an account with Google, add your details and we contact you.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="entered">
+<div id="mwProgress" aria-hidden="true"></div>
+
+<!-- ================= TOP NAV ================= -->
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#top" dir="ltr" data-brand>Webday</a>
+    <nav class="topnav" aria-label="Main">
+      <a href="#quiz">Find a Demo</a>
+      <a href="#uploaded">Examples</a>
+      <a href="#examples">Demos</a>
+      <a href="#price">Price</a>
+      <a href="#faq">Questions</a>
+    </nav>
+    <div class="top-actions">
+      <button class="acct-btn" id="acctBtn" type="button" aria-haspopup="dialog">Create Account</button>
+      <button class="hamb" id="hambBtn" type="button" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      <a class="btn btn-black" href="#order">Order Now</a>
+    </div>
+  </div>
+</header>
+<nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
+  <a href="#quiz">Find a Demo</a>
+  <a href="#uploaded">Examples</a>
+  <a href="#examples">Demo Websites</a>
+  <a href="#price">Price — Rs 5,000</a>
+  <a href="#faq">Common Questions</a>
+  <a href="#order">Order Now</a>
+  <button class="acct-btn" id="acctBtnMobile" type="button" aria-haspopup="dialog">Create Account</button>
+</nav>
+
+<!-- ================= HERO ================= -->
+<div class="hero" id="top">
+  <div class="wrap">
+    <p class="small">Webday — Restaurant, Shop, Salon, a website for everyone</p>
+    <h1><span>Get a Website,</span><br><span>Grow Your Business</span></h1>
+    <p class="lead">Your business's own beautiful website — customers see your menu or products and order online. Whatever website you want, the price is always the same.</p>
+    <div class="hero-cta">
+      <a class="btn btn-black" href="#order">Order a Website</a>
+      <a class="btn btn-white" href="#examples">See 63 Live Demos</a>
+    </div>
+    <p class="hero-price"><span><span>Any Website You Want — Fixed Price</span> <b dir="ltr">Rs 5,000</b></span></p>
+    <div class="hero-trust"><span><b>63</b> live demos</span><span><b>9</b> full examples</span><span>Only <b>Rs 500</b> first</span><span>Ready in <b>2–4 days</b></span><span>Create account with <b>Google</b></span></div>
+
+
+    <div class="hero-photos">
+      <figure><img src="assets/img/demos/restaurant-1.jpg" alt="Restaurant website example" fetchpriority="high" decoding="async"><figcaption>Restaurant</figcaption></figure>
+      <figure><img src="assets/img/demos/coffee-1.jpg" alt="Coffee shop website example" loading="lazy" decoding="async"><figcaption>Coffee Shop</figcaption></figure>
+      <figure><img src="assets/img/demos/flower-1.jpg" alt="Flower shop website example" loading="lazy" decoding="async"><figcaption>Flower Shop</figcaption></figure>
+    </div>
+    <div class="hero-points reveal">
+      <div><h3>Best on Mobile</h3><p>Most customers come from mobile, so the design is made best for them.</p></div>
+      <div><h3>Easy Online Orders</h3><p>Customers order or book on the website — every order reaches you with their name and phone number.</p></div>
+      <div><h3>Only Rs 500 First</h3><p>Pay only Rs 500 first, the remaining Rs 4,500 when the website goes live.</p></div>
+    </div>
+  </div>
+</div>
+
+
+
+
+<div class="ticker" aria-hidden="true"><div class="ticker-track" id="tickerTrack"></div></div>
+
+<section class="stats-sec" id="stats">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="small">Why Webday</p>
+      <h2>Simple Numbers, No Surprises</h2>
+      <p>No hidden charges, no confusion — just one clear deal.</p>
+    </div>
+    <div class="stats">
+      <div class="stat reveal"><b data-count="5000" data-prefix="Rs ">Rs 5,000</b><span>One fixed price — any website</span></div>
+      <div class="stat reveal"><b data-count="500" data-prefix="Rs ">Rs 500</b><span>First payment to start the work</span></div>
+      <div class="stat reveal"><b data-count="63">63</b><span>Live demo websites to try</span></div>
+      <div class="stat reveal"><b data-count="9">9</b><span>Full example websites inside</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="quiz" id="quiz">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="small">Quick Quiz</p>
+      <h2>Which Website Fits Your Business?</h2>
+      <p>Answer 3 quick questions — we will show you the perfect demo. It takes 30 seconds.</p>
+    </div>
+    <div class="quiz-box reveal" id="quizBox">
+      <div class="quiz-bar" aria-hidden="true"><b id="quizProg"></b></div>
+      <div class="quiz-step on" data-step="1">
+        <h3>What is your business?</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-a="food">Food &amp; Drink</button>
+          <button class="quiz-opt" type="button" data-a="shop">Products / Shop</button>
+          <button class="quiz-opt" type="button" data-a="beauty">Beauty &amp; Health</button>
+          <button class="quiz-opt" type="button" data-a="other">Something Else</button>
+        </div>
+      </div>
+      <div class="quiz-step" data-step="2">
+        <h3>What should customers do on the website?</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-a="order">Order &amp; Buy</button>
+          <button class="quiz-opt" type="button" data-a="book">Book an Appointment</button>
+          <button class="quiz-opt" type="button" data-a="browse">Browse &amp; Contact</button>
+        </div>
+      </div>
+      <div class="quiz-step" data-step="3">
+        <h3>Which look do you like?</h3>
+        <div class="quiz-opts">
+          <button class="quiz-opt" type="button" data-a="fresh">Fresh &amp; Bright</button>
+          <button class="quiz-opt" type="button" data-a="bold">Bold &amp; Premium</button>
+          <button class="quiz-opt" type="button" data-a="clean">Clean &amp; Simple</button>
+        </div>
+      </div>
+      <div class="quiz-step quiz-res" data-step="4" id="quizRes" aria-live="polite"></div>
+      <button class="quiz-back" id="quizBack" type="button" hidden>&larr; Back</button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= UPLOADED EXAMPLES ================= -->
+<section class="uploaded" id="uploaded">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="small" id="exUpSmall">Examples</p>
+      <h2 id="exUpTitle">Look at These Examples</h2>
+      <p id="exUpSub"></p>
+    </div>
+    <div class="ex-up-grid" id="exUpGrid"></div>
+  </div>
+</section>
+
+<!-- ================= EXAMPLES ================= -->
+<section class="examples" id="examples">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="small">Real Demo Websites</p>
+      <h2>A Demo Website for Every Business</h2>
+      <p>Every demo is a complete business website with real photos — it really opens and works. Open the demo for your business, add items to the cart or make a booking, then order a website just like it.</p>
+    </div>
+    <div class="demo-tools">
+      <div class="demo-search">
+        <input id="demoSearch" type="search" maxlength="40" autocomplete="off" placeholder="Search your business… salon, pizza, gym…" aria-label="Search demo website">
+      </div>
+      <div class="chips" id="demoChips" role="group" aria-label="Filter demos by category">
+        <button class="chip on" type="button" data-cat="all">All Businesses</button>
+        <button class="chip" type="button" data-cat="food">Food &amp; Drink</button>
+        <button class="chip" type="button" data-cat="shops">Shops</button>
+        <button class="chip" type="button" data-cat="health">Beauty &amp; Health</button>
+        <button class="chip" type="button" data-cat="services">Services</button>
+        <button class="chip" type="button" data-cat="education">Education</button>
+      </div>
+    </div>
+    <p class="demo-count" id="demoCount" aria-live="polite"></p>
+    <div class="demo-grid" id="demoGrid"></div>
+    <p class="demo-none" id="demoNone"></p>
+    <button class="btn btn-white demo-more" id="demoMore" type="button" hidden>Show All 63 Demos</button>
+  </div>
+</section>
+
+<!-- ================= PRICE ================= -->
+<section class="price-sec" id="price">
+  <div class="wrap">
+    <div class="price-card reveal">
+      <p class="small">Webday — One Price, No Packages</p>
+      <h2>Any Website You Want</h2>
+      <p class="price-big" dir="ltr"><small>Rs</small> 5,000 <small>FIXED</small></p>
+      <p class="price-note">Only Rs 500 first, the remaining Rs 4,500 when the website goes live.</p>
+      <div class="price-split" aria-label="Payment split: Rs 500 first, Rs 4,500 when live">
+        <div class="ps-bar"><div class="ps-a"></div><div class="ps-b"></div></div>
+        <div class="ps-labels">
+          <div><b dir="ltr">Rs 500</b><span>First — work starts</span></div>
+          <div class="r"><b dir="ltr">Rs 4,500</b><span>When the website is live</span></div>
+        </div>
+      </div>
+      <div class="includes">
+        <h3>What Do You Get for Rs 5,000?</h3>
+        <ul>
+          <li>Best design on mobile</li>
+          <li>Photos of your business</li>
+          <li>Menu / products with prices</li>
+          <li>Online order / booking form</li>
+          <li>Order form — customers order directly</li>
+          <li>Your name, address and timings</li>
+        </ul>
+      </div>
+      <a class="btn btn-black" href="#order">Order Now</a>
+      <p class="domain-note">The domain (website name, like yourshop.com) will be the customer's own.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROCESS ================= -->
+<section class="process" id="process">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="small">How It Works</p>
+      <h2>How Does Ordering Work?</h2>
+      <p>Just four easy steps — the rest is our job.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><div class="num">1</div><h3>Order Now</h3><p>Fill the form below. Your order reaches us straight away.</p></div>
+      <div class="step reveal"><div class="num">2</div><h3>Pay Rs 500 First</h3><p>Pay only Rs 500 first so work can start.</p></div>
+      <div class="step reveal"><div class="num">3</div><h3>Website Is Made</h3><p>The website is prepared with the business name, photos and menu.</p></div>
+      <div class="step reveal"><div class="num">4</div><h3>It Goes Live</h3><p>The remaining Rs 4,500 when the website goes live — customers start ordering.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ORDER ================= -->
+<section class="order-sec" id="order">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="small">Webday — Order</p>
+      <h2>Order a Website</h2>
+      <p>Create your account with Google and add your details below — we will contact you ourselves on your phone number.</p>
+    </div>
+    <div class="order-box reveal">
+      <div class="acct-first" id="acctFirst">
+        <p><b>First create your account</b> with Google — your profile and details stay with your order, and we contact you ourselves. Ordering without an account also works.</p>
+        <button class="btn btn-black" id="orderAcctBtn" type="button">Create Account with Google</button>
+      </div>
+      <form id="orderForm" novalidate>
+        <div class="two">
+          <div class="field" id="f-name">
+            <label for="name"><span>Your Name</span> <span class="req">*</span></label>
+            <input id="name" type="text" autocomplete="name" maxlength="60" placeholder="Example: Ahmed Khan">
+            <p class="err">Write your name (at least 3 letters).</p>
+          </div>
+          <div class="field" id="f-phone">
+            <label for="phone"><span>Phone Number</span> <span class="req">*</span></label>
+            <input id="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" placeholder="Example: 0300 1234567">
+            <p class="err">Write a correct phone number (10 to 13 digits).</p>
+          </div>
+        </div>
+        <div class="field" id="f-type">
+          <label for="type"><span>What Kind of Website Do You Want?</span> <span class="req">*</span></label>
+          <select id="type">
+            <option value="">— Choose —</option>
+            <option value="restaurant">Restaurant Order Website</option>
+            <option value="coffee">Coffee Shop Website</option>
+            <option value="shop">Shop / Store Website</option>
+            <option value="flower">Flower / Gift Shop Website</option>
+            <option value="beauty">Beauty Shop Website</option>
+            <option value="juice">Juice Shop Website</option>
+            <option value="salon">Salon / Clinic Booking Website</option>
+            <option value="academy">Academy Website</option>
+            <option value="gym">Gym / Fitness Website</option>
+            <option value="hotel">Hotel / Travel Website</option>
+            <option value="realestate">Real Estate Website</option>
+            <option value="ecommerce">Online Store Website</option>
+            <option value="portfolio">Portfolio Website</option>
+            <option value="other">Other Type</option>
+          </select>
+          <p class="err">Choose the website type.</p>
+        </div>
+        <div class="field">
+          <label for="detail">Details of Your Business</label>
+          <textarea id="detail" maxlength="500" placeholder="Example: I have a burger shop. I want a menu, photos and online ordering."></textarea>
+        </div>
+        <div class="hp-field" aria-hidden="true">
+          <label for="companyWebsite">Company website</label>
+          <input id="companyWebsite" name="companyWebsite" type="text" tabindex="-1" autocomplete="off" maxlength="100">
+        </div>
+        <div class="summary">
+          <div class="row"><span>Website (fixed price)</span><b dir="ltr">Rs 5,000</b></div>
+          <div class="row"><span>First (advance)</span><b dir="ltr">Rs 500</b></div>
+          <div class="row total"><span>When the website goes live</span><b dir="ltr">Rs 4,500</b></div>
+        </div>
+        <button class="btn btn-black" type="submit" id="submitBtn">Send Order</button>
+        <p class="form-note" id="formNote">Pressing the button sends your order straight to us.</p>
+      </form>
+
+      <div class="confirm" id="confirm" aria-live="polite">
+        <div class="tick" id="confirmTick" aria-hidden="true">✓</div>
+        <h3 id="confirmTitle">Order Received — Thank You!</h3>
+        <div><span class="ono" id="orderNo"></span></div>
+        <p class="confirm-msg" id="confirmMsg">Your order has been sent successfully. We will contact you soon on the phone number you gave. Pay only Rs 500 first; the remaining Rs 4,500 when the website goes live.</p>
+        <p class="confirm-error" id="confirmError" role="alert" hidden></p>
+        <div class="sum" id="confirmSum"></div>
+        <button class="copy-no" id="copyOrderBtn" type="button">Copy Order Number</button>
+        <button class="again" id="againBtn" type="button">Place a new order</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="faq-sec" id="faq">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="small">Questions & Answers</p>
+      <h2>Common Questions</h2>
+      <p>Anything you don't understand, write it in the order form — we will contact you and answer everything.</p>
+    </div>
+    <div class="faq-search"><input id="faqSearch" type="search" maxlength="60" autocomplete="off" placeholder="Search questions… payment, domain, days…" aria-label="Search questions"></div>
+    <div class="faq-list" id="faqList">
+      <details class="reveal"><summary>Is every website really Rs 5,000?</summary><p>Yes. Restaurant or shop, salon or clinic — whatever website you want, the price is fixed at Rs 5,000. No packages, no hidden charges.</p></details>
+      <details class="reveal"><summary>How many days will the website take?</summary><p>Usually the website is ready in 2 to 4 days. Work starts as soon as the advance arrives, and the sooner you send photos and menu, the sooner it goes live.</p></details>
+      <details class="reveal"><summary>Whose will the domain be?</summary><p>The domain (website name) will be your own, in your name. Its cost is not included in Rs 5,000 — it is paid once a year and the website always stays yours.</p></details>
+      <details class="reveal"><summary>How is payment made?</summary><p>Only Rs 500 first, the remaining Rs 4,500 when the website is ready and live. Full payment is never asked before the website goes live.</p></details>
+      <details class="reveal"><summary>I don't know computers, how will I get orders?</summary><p>The customer orders on the website and that order reaches you with their name and phone number. You just contact them — there is no difficult system.</p></details>
+      <details class="reveal"><summary>What do I need to send you?</summary><p>Just your business name, photos, and menu or product list with prices. After you order, we contact you ourselves and take everything from you — the rest is our job.</p></details>
+      <details class="reveal"><summary>Can I try a demo before ordering?</summary><p>Yes. Open any of the 63 demos above, add items to the cart or make a booking. Your real website will work the same way, with your own name and products.</p></details>
+    </div>
+    <p class="demo-none" id="faqNone">No questions matched — ask us in the order form and we will contact you with the answer.</p>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap">
+    <div class="brand" dir="ltr" data-brand>Webday</div>
+    <p>Your business website — beautiful, fast, with easy online ordering. Any website you want, fixed price Rs 5,000.</p>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="#quiz">Find a Demo</a><a href="#uploaded">Examples</a><a href="#examples">Demos</a><a href="#price">Price</a><a href="#order">Order</a>
+    </nav>
+    <p class="fine">© <span dir="ltr" data-brand>Webday</span> <span>— To order, create your account and fill the form above; we will contact you.</span></p>
+  </div>
+</footer>
+
+<div class="demo-overlay" id="demoOverlay" hidden role="dialog" aria-modal="true" aria-label="Demo website">
+  <div class="demo-bar">
+    <button class="demo-back" id="demoBack" type="button"></button>
+    <div class="db-title" id="demoBarTitle" dir="ltr"></div>
+    <button class="demo-want" id="demoWant" type="button"></button>
+  </div>
+  <div id="demoContent"></div>
+</div>
+
+<div class="example-overlay" id="exampleOverlay" hidden role="dialog" aria-modal="true" aria-label="Example website">
+  <div class="demo-bar">
+    <button class="demo-back" id="exampleBack" type="button"></button>
+    <div class="db-title" id="exampleTitle" dir="ltr"></div>
+    <button class="demo-want" id="exampleWant" type="button"></button>
+  </div>
+  <iframe class="example-frame" id="exampleFrame" title="Example website" sandbox="allow-scripts allow-same-origin allow-popups"></iframe>
+</div>
+
+
+<div class="acct-overlay" id="acctOverlay" hidden>
+  <div class="acct-box" role="dialog" aria-modal="true" aria-labelledby="acctTitle">
+    <button class="acct-x" id="acctClose" type="button" aria-label="Close account panel">&#10005;</button>
+    <div id="acctSignedOut">
+      <span class="small">Webday Account</span>
+      <h2 id="acctTitle">Create Account</h2>
+      <p>Create an account and buy a website in a few taps. Sign in is only with Google — there is no password to remember.</p>
+      <p>When you continue, an account is created with Google and the profile (name, email and photo) is saved in the Webday sheet.</p>
+      <div class="acct-google" id="googleBtnWrap">
+        <button class="google-btn" id="googleFallbackBtn" type="button">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34.3 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34.3 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.3-2.3 4.3-4.1 5.6l6.2 5.2C36.9 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg>
+          Continue with Google
+        </button>
+      </div>
+      <p class="acct-msg" id="acctMsg" role="status" aria-live="polite"></p>
+      <p class="acct-note">No password is ever asked or saved. Ordering also works without an account.</p>
+    </div>
+    <div id="acctSignedIn" class="acct-profile" hidden>
+      <span class="small">Webday Account</span>
+      <h2>Welcome</h2>
+      <div id="acctPhotoWrap"></div>
+      <div class="acct-name" id="acctName"></div>
+      <div class="acct-email" id="acctEmail"></div>
+      <div class="acct-orders">
+        <b>My Orders</b>
+        <p>Orders placed while signed in are saved in the Webday sheet with this account email. The order form name is filled from the profile — just add your phone number and send. We will contact you ourselves.</p>
+      </div>
+      <div class="acct-actions">
+        <button class="btn btn-black" id="acctOrderBtn" type="button">Buy a Website — Rs 5,000</button>
+        <button class="btn btn-white" id="acctSignOut" type="button">Sign Out</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<canvas id="confetti" aria-hidden="true"></canvas>
+<div id="mwToast" role="status" aria-live="polite"></div>
+<button id="topBtn" type="button" aria-label="Back to top" hidden>&uarr;</button>
+
+<div class="mobile-bar">
+  <div class="from"><span>Fixed price</span><b dir="ltr">Rs 5,000</b></div>
+  <a class="btn btn-red" href="#order">Order Now</a>
+</div>
+
+<script src="js/main.js" defer></script>
+<script src="js/order-form.js" defer></script>
+<script src="js/account.js" defer></script>
+<script src="js/demos.js" defer></script>
+<script src="js/examples.js" defer></script>
+<script src="js/extras.js" defer></script>
+</body>
+</html>
