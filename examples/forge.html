@@ -2355,7 +2355,8 @@ console.log("all:", results.join(", "));</textarea>
   const toggle = document.getElementById('theme-toggle');
   const label = toggle.querySelector('[data-theme-label]');
   
-  const saved = localStorage.getItem('forge-theme');
+  let saved = null;
+  try { saved = localStorage.getItem('forge-theme'); } catch (e) {}
   if (saved) {
     root.setAttribute('data-theme', saved);
     label.textContent = saved === 'dim' ? 'light' : 'dim';
@@ -2366,7 +2367,7 @@ console.log("all:", results.join(", "));</textarea>
     const next = current === 'dim' ? 'light' : 'dim';
     root.setAttribute('data-theme', next);
     label.textContent = next === 'dim' ? 'light' : 'dim';
-    localStorage.setItem('forge-theme', next);
+    try { localStorage.setItem('forge-theme', next); } catch (e) {}
   });
 
   /* ============ Reading progress bar ============ */
